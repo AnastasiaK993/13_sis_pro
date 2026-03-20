@@ -1,0 +1,8 @@
+﻿  tentri.cpp
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\tentri.cpp(200,13): warning C4311: приведение типов: усечение указателя из "LPVOID" в "int"
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\tentri.cpp(200,13): warning C4302: приведение типов: усечение из "LPVOID" к "int"
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\tentri.cpp(273,13): warning C4311: приведение типов: усечение указателя из "LPVOID" в "int"
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\tentri.cpp(273,13): warning C4302: приведение типов: усечение из "LPVOID" к "int"
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\tentri.cpp(337,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\tentri.cpp(390,57): warning C4312: приведение типов: преобразование из "int" в "void *" большего размера
+  tentri.vcxproj -> C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\tentri\x64\Debug\tentri.exe
